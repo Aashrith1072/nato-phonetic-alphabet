@@ -19,7 +19,7 @@ Output: ['Papa', 'Yankee', 'Tango', 'Hotel', 'Oscar', 'November']
 - **Python 3.13**
 - **Pandas** — CSV reading and DataFrame iteration
 
-## 📁 Project Structure
+##  Project Structure
 nato-phonetic-alphabet/
 main.py
 
@@ -28,7 +28,7 @@ main.py
  README.md
 
 
-## ⚙️ Setup & Run
+##  Setup & Run
 
 1. Clone the repository
 ```bash
